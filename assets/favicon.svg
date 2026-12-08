@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 276">
+  <defs>
+    <clipPath id="kite"><path d="M120 8 L232 122 L120 268 L8 122 Z"/></clipPath>
+    <g id="pad">
+      <ellipse cx="0" cy="-100" rx="29" ry="35"/>
+      <path d="M-13 -72 Q0 -60 -6 -50 H6 Q0 -60 13 -72 Z"/>
+      <rect x="-6" y="-52" width="12" height="54" rx="4"/>
+    </g>
+    <g id="holes">
+      <circle cx="0" cy="-118" r="2.6"/><circle cx="-10" cy="-110" r="2.6"/><circle cx="10" cy="-110" r="2.6"/>
+      <circle cx="-14" cy="-98" r="2.6"/><circle cx="0" cy="-102" r="2.6"/><circle cx="14" cy="-98" r="2.6"/>
+      <circle cx="-8" cy="-88" r="2.6"/><circle cx="8" cy="-88" r="2.6"/>
+    </g>
+  </defs>
+  <!-- pipa -->
+  <path d="M120 8 L232 122 L120 268 L8 122 Z" fill="#0a0a08"/>
+  <g clip-path="url(#kite)">
+    <path d="M8 122 H232" stroke="#efd5a7" stroke-opacity=".18" stroke-width="2"/>
+    <g fill="none" stroke="#8cc710" stroke-width="4" stroke-linecap="round">
+      <path d="M60 232 q10-7 20 0 t20 0 t20 0 t20 0 t20 0 t20 0"/>
+      <path d="M80 250 q10-7 20 0 t20 0 t20 0 t20 0"/>
+    </g>
+  </g>
+  <!-- raquetes = varetas -->
+  <g fill="#efd5a7">
+    <use href="#pad" transform="translate(140 198) rotate(-42)"/>
+    <use href="#pad" transform="translate(100 198) rotate(42)"/>
+  </g>
+  <g fill="#0a0a08">
+    <use href="#holes" transform="translate(140 198) rotate(-42)"/>
+    <use href="#holes" transform="translate(100 198) rotate(42)"/>
+  </g>
+  <!-- bola-sol -->
+  <circle cx="120" cy="56" r="18" fill="#8cc710"/>
+  <path d="M107 44 q8 12 0 24 M133 44 q-8 12 0 24" fill="none" stroke="#0a0a08" stroke-width="3" stroke-linecap="round"/>
+  <!-- contorno da pipa -->
+  <path d="M120 8 L232 122 L120 268 L8 122 Z" fill="none" stroke="#efd5a7" stroke-width="7" stroke-linejoin="round"/>
+</svg>
